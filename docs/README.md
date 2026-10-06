@@ -61,7 +61,10 @@ perimeter(3, 5, 6)  # 14
 - `729335b` — Add triangle module
 - `a3e5890` — fix rectnagle perimeter
 - `bcd62f9` — Add docstrings to all functions
-- Add project documentation
+- `e0aedb6` — Add project documentation
+- `228c29d` — Fix typos in docs
+- `e950297` — Fix typos in docstrings
+- Update change history in docs
 
 ## Формулы
 
