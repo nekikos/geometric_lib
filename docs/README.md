@@ -64,7 +64,16 @@ perimeter(3, 5, 6)  # 14
 - `e0aedb6` — Add project documentation
 - `228c29d` — Fix typos in docs
 - `e950297` — Fix typos in docstrings
-- Update change history in docs
+- `7a44f1f` — Update change history in docs
+- `81bf57f` — Add unit tests for all figures
+- Add testing info to docs
+
+## Тесты
+Unit-тесты на `unittest` лежат в файлах `test_circle.py`, `test_square.py`,
+`test_rectangle.py`, `test_triangle.py`. Запуск всех тестов из корня проекта:
+```
+python -m unittest -v
+```
 
 ## Формулы
 
