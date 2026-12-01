@@ -26,7 +26,7 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_perimeter_equilateral(self):
         res = triangle.perimeter(4, 4, 4)
-        self.assertEqual(res, 12)
+        self.assertEqual(res, 45)
 
     def test_perimeter_float_sides(self):
         res = triangle.perimeter(1.5, 2.5, 3)

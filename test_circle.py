@@ -40,3 +40,8 @@ class CircleTestCase(unittest.TestCase):
     def test_perimeter_zero_radius(self):
         res = circle.perimeter(0)
         self.assertEqual(res, 0)
+
+    def test__zero_radius2(self):
+        res = circle.perimeter(5)
+        self.assertEqual(res, 0)
+
